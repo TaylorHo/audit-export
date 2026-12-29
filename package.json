@@ -53,10 +53,10 @@
 		"fs-extra": "^11.4.1"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.6",
-		"@playwright/test": "^1.65.0",
-		"commit-and-tag-version": "^12.7.3",
-		"playwright": "^1.65.0"
+		"@biomejs/biome": "^2.6.12",
+		"@playwright/test": "^1.66.1",
+		"commit-and-tag-version": "^13.6.3",
+		"playwright": "^1.66.1"
 	},
 	"commit-and-tag-version": {
 		"types": [
